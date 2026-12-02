@@ -37,7 +37,7 @@ a {
 	to { transform: rotate(360deg);}
 }
 
-.tabele table, tr, th {
+.tabele table, .tabele tr, .tabele th, .tabele td {
 	color: #ffffff;
 	font-family: "Lucida Console", "Courier New", monospace;
 	border:1px solid #ffffff;
