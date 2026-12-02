@@ -1,0 +1,51 @@
+h1, h2 {
+	color: #ffffff;
+	font-family: "Lucida Console", "Courier New", monospace;
+}
+
+p {
+	color: #ffffff;
+	font-family: "Lucida Console", "Courier New", monospace;
+}
+
+body {
+	background-color: #303030;
+}
+
+.daszek {
+	margin-left: 1%;
+}
+
+.gierek {
+	height: 1em;
+	width: 1em;
+	vertical-align: middle;
+	animation: budowanie-bloku 2s linear infinite;
+	backface-visibility: hidden;
+	transform: translateZ(0);
+	image-rendering: auto;
+}
+
+@keyframes budowanie-bloku {
+	from { transform: rotate(0deg);}
+	to { transform: rotate(360deg);}
+}
+
+.tabele table, tr, th {
+	color: #ffffff;
+	font-family: "Lucida Console", "Courier New", monospace;
+	border:1px solid #ffffff;
+	text-align: left;
+}
+
+.tabele a {
+	color: #4dd0e1;
+	font-family: "Lucida Console", "Courier New", monospace;
+	border:1px solid #ffffff;
+	text-align: left;
+}
+
+.wazne {
+	color: #FF2020;
+	font-family: "Lucida Console", "Courier New", monospace;
+}
