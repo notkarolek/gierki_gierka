@@ -12,6 +12,12 @@ body {
 	background-color: #303030;
 }
 
+a {
+	color: #4dd0e1;
+	font-family: "Lucida Console", "Courier New", monospace;
+	text-align: left;
+}
+
 .daszek {
 	margin-left: 1%;
 }
@@ -38,11 +44,7 @@ body {
 	text-align: left;
 }
 
-.tabele a {
-	color: #4dd0e1;
-	font-family: "Lucida Console", "Courier New", monospace;
-	text-align: left;
-}
+
 
 .wazne {
 	color: #FF2020;
